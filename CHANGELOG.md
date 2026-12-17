@@ -5,13 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.0.2] - 2026-12-17
 
 ### Added
 - Add date_formatter by @salespaulo
 - Add GEMINI file by @salespaulo
 
 ### Changed
+- Merge pull request #2 from gleam-br/issue/1/zip_tar_tests by @salespaulo in [#2](https://github.com/gleam-br/gbr_erl/pull/2)
+- Melhorando modulo zip, inclusao do tar e testes unitarios by @salespaulo
+- Update changelog by @github-actions[bot]
 - Upgrade gh action/checkout@6 by @salespaulo
 - Format gleam.toml deps, targets and metadata by @salespaulo
 - Doc fix ident by @salespaulo
@@ -20,6 +23,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Doc add hex module zip by @salespaulo
 
 ### Fixed
+- Format by @salespaulo
+- Gh actions by @salespaulo
+- Manifest.toml by @salespaulo
+- Manifest.toml by @salespaulo
 - Fix duplicate gitignore and readme doc by @salespaulo
 - Fix gh workflow issue to doc perm contents write by @salespaulo
 - Fix gh workflow issue to doc perm contents write by @salespaulo
@@ -64,7 +71,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## New Contributors
 * @salespaulo made their first contribution
-[unreleased]: https://github.com/gleam-br/gbr_erl/compare/v1.0.1..HEAD
+[1.0.2]: https://github.com/gleam-br/gbr_erl/compare/v1.0.1..v1.0.2
 [1.0.1]: https://github.com/gleam-br/gbr_erl/compare/v1.0.0..v1.0.1
 [1.0.0]: https://github.com/gleam-br/gbr_erl/compare/v0.0.1..v1.0.0
 
